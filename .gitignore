@@ -29,3 +29,6 @@ keystore.properties
 build/
 .env
 .env.*
+CLAUDE.md
+JOURNAL.md
+.claude/
