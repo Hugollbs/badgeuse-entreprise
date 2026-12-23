@@ -1,5 +1,7 @@
 # Badgeuse
 
+> **In English:** Android time clock for town hall staff, running in kiosk mode on a tablet: PIN check-in, admin area, CSV and PDF export, encrypted backups. Screenshots use made-up data.
+
 Application Android de **pointage du personnel d'une mairie**, pensée pour tourner sur une tablette en **mode kiosque** à l'accueil : chaque agent s'identifie avec un code à 4 chiffres et enregistre son arrivée, sa pause ou son départ.
 
 > Les captures ci-dessous utilisent des **données fictives** (agents « Marie Dupont », « Paul Martin »… et « Mairie d'Exemple-sur-Loire »).
